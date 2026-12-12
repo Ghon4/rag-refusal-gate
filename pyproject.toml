@@ -1,0 +1,10 @@
+[project]
+name = "rag-refusal-gate"
+version = "0.1.0"
+description = "Does a retrieval distance cutoff separate the questions a document set can answer from the ones it cannot?"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.8"]
+
+# These are scripts, not an installable package.
+[tool.uv]
+package = false

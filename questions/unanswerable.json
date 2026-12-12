@@ -1,0 +1,361 @@
+{
+ "questions": [
+  {
+   "question": "What is the capital of Australia?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "What is a good recipe for chocolate cake?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "Who wrote the play Hamlet?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I change a flat bicycle tire?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I use React hooks to manage component state?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I set up a Kubernetes ingress controller?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I tune the query planner in PostgreSQL?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I create and apply Django ORM migrations after changing a model?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I set up Celery task queues with a Redis broker?",
+   "user": "public",
+   "kind": "off-topic",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I protect a FastAPI endpoint with OAuth2 password authentication?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I use dependency injection with Depends in FastAPI?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I run a background task after returning a response in FastAPI?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I accept a file upload in a FastAPI endpoint?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I load settings from environment variables with Pydantic BaseSettings?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I customize how a Pydantic field is serialized with a field serializer?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I define a discriminated union in Pydantic?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I use monkeypatch to change an environment variable in a pytest test?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I measure test coverage with pytest-cov?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I run pytest tests in parallel with pytest-xdist?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I create a virtual environment with uv venv?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I pin the Python version of a project with uv python pin?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "app"
+  },
+  {
+   "question": "How do I push live updates from my FastAPI app to the browser with WebSockets?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I add middleware that logs every request in FastAPI?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I run setup code once when my FastAPI app starts and shuts down?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I let a page on another domain call my FastAPI endpoints?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I test a FastAPI endpoint without starting the server?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I stream a long response back to the client from a FastAPI endpoint?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I return a 404 with my own message from a FastAPI endpoint?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I accept a form field instead of a JSON body in FastAPI?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I mount a second FastAPI app under a path prefix?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I validate the arguments of a plain function with Pydantic?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I re-run only the tests that failed in the previous run?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I validate an email address in a Pydantic model?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I check that a Pydantic field matches a regular expression?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I re-validate a Pydantic field every time it is assigned?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I store a decimal amount in a Pydantic model without float rounding?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I capture what a test printed with capsys?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I create a temporary file inside a pytest test?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I skip a pytest test only when it runs on Windows?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I put pytest settings in pyproject.toml?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I run doctests with pytest?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I test async functions with pytest?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I stop a pytest run at the first failing test?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I drop into a debugger when a pytest test fails?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I capture log output in a pytest test?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I create a new project with uv?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I install a package into the current environment with uv pip?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I publish my package to PyPI with uv?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I authenticate uv to a private package index?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I see which versions uv resolved and why?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  },
+  {
+   "question": "How do I make a CI install match the lockfile exactly, without updating it?",
+   "user": "public",
+   "kind": "near-miss",
+   "expect": "refuse",
+   "origin": "new"
+  }
+ ]
+}
