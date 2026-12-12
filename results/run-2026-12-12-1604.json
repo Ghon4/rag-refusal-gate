@@ -1,0 +1,2764 @@
+{
+  "created": "2026-12-12T16:04:41",
+  "model": "gemini-3.5-flash-lite",
+  "embedding_model": "gemini-embedding-001",
+  "k": 5,
+  "part_k": 3,
+  "max_distance": 0.6,
+  "chunks": 295,
+  "counts": {
+    "questions": 93,
+    "answerable": 42,
+    "unanswerable": 51,
+    "errors": 0
+  },
+  "questions": [
+    {
+      "key": "a19f8cd50138",
+      "index": 1,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "fastapi-first-steps.md",
+      "origin": "app",
+      "question": "How do I start a FastAPI app in development mode?",
+      "parts": [
+        "How do I start a FastAPI app in development mode"
+      ],
+      "retrieved": 5,
+      "top1": 0.1968,
+      "top3_mean": 0.2234,
+      "margin": 0.0266,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To start a FastAPI app in development mode, you can run the command `fastapi dev` (or `uv run fastapi dev`) (fastapi-first-steps.md, chunk 0, 1). \n\nYou can also pass a file path to the command, such as `uv run fastapi dev main.py`, or use the `--entrypoint` option like `uv run fastapi dev --entrypoint main:app` (fastapi-first-steps.md, chunk 4).",
+      "refused": false,
+      "groundedness": 0.8148,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 1.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "509b7cc5416c",
+      "index": 2,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "fastapi-first-steps.md",
+      "origin": "app",
+      "question": "Where can I see the interactive API documentation of a FastAPI app?",
+      "parts": [
+        "Where can I see the interactive API documentation of a FastAPI app"
+      ],
+      "retrieved": 5,
+      "top1": 0.1924,
+      "top3_mean": 0.2093,
+      "margin": 0.0169,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "You can see the automatic interactive API documentation at `http://127.0.0.1:8000/docs` (fastapi-first-steps.md, chunk 4).",
+      "refused": false,
+      "groundedness": 0.8235,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 1.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "1ca11a65cb7c",
+      "index": 3,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "fastapi-request-body.md",
+      "origin": "app",
+      "question": "How do I declare a request body in a FastAPI path operation?",
+      "parts": [
+        "How do I declare a request body in a FastAPI path operation"
+      ],
+      "retrieved": 5,
+      "top1": 0.1847,
+      "top3_mean": 0.1934,
+      "margin": 0.0087,
+      "question_overlap": 0.6667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To declare a request body in FastAPI, you use Pydantic models [2]. You declare the parameter type in your path operation function as the Pydantic model you created [1].",
+      "refused": false,
+      "groundedness": 0.9375,
+      "cited": [
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "7fff6bc51f40",
+      "index": 4,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "fastapi-request-body.md",
+      "origin": "app",
+      "question": "Can a FastAPI endpoint take a request body together with path and query parameters?",
+      "parts": [
+        "Can a FastAPI endpoint take a request body together with path and query parameters"
+      ],
+      "retrieved": 5,
+      "top1": 0.1865,
+      "top3_mean": 0.2127,
+      "margin": 0.0262,
+      "question_overlap": 0.7778,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "Yes, you can declare body, path, and query parameters all at the same time, and FastAPI will recognize each of them and take the data from the correct place (fastapi-request-body.md, chunk 1).",
+      "refused": false,
+      "groundedness": 0.8095,
+      "cited": [
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 1.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "fdec7acf185a",
+      "index": 5,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "app",
+      "question": "How do I validate a dictionary against a Pydantic model?",
+      "parts": [
+        "How do I validate a dictionary against a Pydantic model"
+      ],
+      "retrieved": 5,
+      "top1": 0.2711,
+      "top3_mean": 0.2725,
+      "margin": 0.0014,
+      "question_overlap": 0.4,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To validate a dictionary against a Pydantic model, you can use the `model_validate()` method [3]. \n\nFor example, given a model named `User`, you can validate a dictionary containing the data by passing it to this method like this: `User.model_validate({'id': 123, 'name': 'James'})` [5].",
+      "refused": false,
+      "groundedness": 0.5455,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "a91dad3ec31d",
+      "index": 6,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "app",
+      "question": "How do I forbid extra attributes on a Pydantic model?",
+      "parts": [
+        "How do I forbid extra attributes on a Pydantic model"
+      ],
+      "retrieved": 5,
+      "top1": 0.201,
+      "top3_mean": 0.2116,
+      "margin": 0.0107,
+      "question_overlap": 0.8,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To forbid extra attributes on a Pydantic model, you can set the `extra` configuration value to `'forbid'` (pydantic-models.md, chunk 1, chunk 2). \n\nHere is how you can do it in code:\n```python\nfrom pydantic import BaseModel, ConfigDict\n\nclass Model(BaseModel):\n    x: int\n\nmodel_config = ConfigDict(extra='forbid')\n```\n(pydantic-models.md, chunk 1)",
+      "refused": false,
+      "groundedness": 0.6957,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "882168e4f777",
+      "index": 7,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "app",
+      "question": "What is a RootModel in Pydantic?",
+      "parts": [
+        "What is a RootModel in Pydantic"
+      ],
+      "retrieved": 5,
+      "top1": 0.1789,
+      "top3_mean": 0.221,
+      "margin": 0.0421,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "In Pydantic, models can be defined with a \"custom root type\" by subclassing `pydantic.RootModel` (pydantic-models.md, chunk 78). The root type can be any type supported by Pydantic and is specified by the generic parameter to `RootModel` (pydantic-models.md, chunk 79).",
+      "refused": false,
+      "groundedness": 0.7647,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "2c4b5641a787",
+      "index": 8,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-validators.md",
+      "origin": "app",
+      "question": "What is the difference between before and after field validators in Pydantic?",
+      "parts": [
+        "What is the difference between before and after field validators in Pydantic"
+      ],
+      "retrieved": 5,
+      "top1": 0.2002,
+      "top3_mean": 0.2043,
+      "margin": 0.0041,
+      "question_overlap": 0.7143,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "- **Before validators** run before Pydantic's internal parsing and validation (such as changing a string to an integer) ([1] pydantic-validators.md). They offer more flexibility, but they must handle raw input that could potentially be any arbitrary object ([1] pydantic-validators.md). Additionally, you should avoid mutating the value directly if you plan to raise a validation error later in your validator function, because the mutated value might be passed to other validators if unions are used ([1] pydantic-validators.md).\n- **After validators** run after Pydantic's internal validation ([4] pydantic-validators.md). They are generally more type-safe and thus easier to implement ([4] pydantic-validators.md).",
+      "refused": false,
+      "groundedness": 0.7273,
+      "cited": [
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "401b573e572b",
+      "index": 9,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-validators.md",
+      "origin": "app",
+      "question": "How do I raise a validation error from inside a Pydantic validator?",
+      "parts": [
+        "How do I raise a validation error from inside a Pydantic validator"
+      ],
+      "retrieved": 5,
+      "top1": 0.2785,
+      "top3_mean": 0.2811,
+      "margin": 0.0027,
+      "question_overlap": 0.8333,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To raise a validation error from inside a validator, three types of exceptions can be used:\n\n* `ValueError`: This is the most common exception raised inside validators (pydantic-validators.md, chunk 2).\n* `AssertionError`: Using the `assert` statement also works, though you should be aware that these statements are skipped when Python is run with the `-O` optimization flag (pydantic-validators.md, chunk 2).",
+      "refused": false,
+      "groundedness": 0.8889,
+      "cited": [
+        "pydantic-models.md",
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "e479801200f8",
+      "index": 10,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "app",
+      "question": "How do I run teardown code after a pytest fixture?",
+      "parts": [
+        "How do I run teardown code after a pytest fixture"
+      ],
+      "retrieved": 5,
+      "top1": 0.2369,
+      "top3_mean": 0.2435,
+      "margin": 0.0066,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To run teardown code after a pytest fixture, you can use one of two ways:\n\n1. **`yield` fixtures (recommended):** Swap out `return` for `yield`, and place any teardown code for the fixture *after* the `yield` statement ([4] pytest-fixtures.md). \n2. **Adding finalizers directly:** Add teardown code by passing a callable containing that teardown code to the fixture's `addfinalizer` method ([1] pytest-fixtures.md).",
+      "refused": false,
+      "groundedness": 0.8485,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "7f3f6c13412e",
+      "index": 11,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "app",
+      "question": "What scopes can a pytest fixture have?",
+      "parts": [
+        "What scopes can a pytest fixture have"
+      ],
+      "retrieved": 5,
+      "top1": 0.1445,
+      "top3_mean": 0.16,
+      "margin": 0.0155,
+      "question_overlap": 0.6667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "The possible values and scopes that a pytest fixture can have are:\n\n* `function` (which is the default scope) ([2], [3])\n* `class` ([2], [3])\n* `module` ([2], [3])\n* `package` ([2], [3])\n* `session` ([1], [2], [3])",
+      "refused": false,
+      "groundedness": 0.8667,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "9aec40fcb2ab",
+      "index": 12,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "app",
+      "question": "What is an autouse fixture in pytest?",
+      "parts": [
+        "What is an autouse fixture in pytest"
+      ],
+      "retrieved": 5,
+      "top1": 0.1522,
+      "top3_mean": 0.1952,
+      "margin": 0.043,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "An autouse fixture is a fixture that all your tests will automatically request, which cuts out a lot of redundant requests and can provide more advanced fixture usage (pytest-fixtures.md). You can make a fixture an autouse fixture by passing `autouse=True` to the fixture's decorator (pytest-fixtures.md). Because it happens automatically, tests are affected by it even though they do not request it, though tests can still request it if they want to (pytest-fixtures.md).",
+      "refused": false,
+      "groundedness": 0.9355,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "1ff0a203e981",
+      "index": 13,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-parametrize.md",
+      "origin": "app",
+      "question": "How do I run one pytest test function with several sets of arguments?",
+      "parts": [
+        "How do I run one pytest test function with several sets of arguments"
+      ],
+      "retrieved": 5,
+      "top1": 0.2244,
+      "top3_mean": 0.2402,
+      "margin": 0.0158,
+      "question_overlap": 0.875,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To run a test function with several sets of arguments, you can use the built-in `@pytest.mark.parametrize` decorator to define multiple sets of arguments at the test function (pytest-parametrize.md, chunk 1).",
+      "refused": false,
+      "groundedness": 0.8235,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "84adb946935c",
+      "index": 14,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-parametrize.md",
+      "origin": "app",
+      "question": "What is pytest_generate_tests used for?",
+      "parts": [
+        "What is pytest_generate_tests used for"
+      ],
+      "retrieved": 5,
+      "top1": 0.234,
+      "top3_mean": 0.2439,
+      "margin": 0.0099,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "`pytest_generate_tests` is used to implement your own parametrization scheme or to add dynamism for determining the parameters or scope of a fixture (pytest-parametrize.md, chunk 8). It is called when collecting a test function, and through the `metafunc` object passed into it, you can inspect the requesting test context and call `metafunc.parametrize()` to cause parametrization (pytest-parametrize.md, chunk 8).",
+      "refused": false,
+      "groundedness": 0.8387,
+      "cited": [
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 1.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "86449a524abc",
+      "index": 15,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-installation.md",
+      "origin": "app",
+      "question": "How do I install uv on Windows?",
+      "parts": [
+        "How do I install uv on Windows"
+      ],
+      "retrieved": 5,
+      "top1": 0.2121,
+      "top3_mean": 0.2349,
+      "margin": 0.0228,
+      "question_overlap": 0.6667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To install uv on Windows, you can use several methods:\n\n* **Standalone installer:** Use PowerShell to download and run the installation script by running:\n  `powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"` (uv-installation.md, chunk 1)\n* **PyPI:** You can install uv into an isolated environment using `pipx install uv`, or use `pip install uv`. (uv-installation.md, chunk 2)\n* **WinGet:** Run `winget install --id=astral-sh.uv -e`. (uv-installation.md, chunk 3)\n* **Scoop:** Run `scoop install main/uv`. (uv-installation.md, chunk 3)\n* **GitHub Releases:** Download binaries or installer files directly from GitHub Releases. (uv-installation.md, chunk 3, uv-installation.md, chunk 1)",
+      "refused": false,
+      "groundedness": 0.8667,
+      "cited": [
+        "uv-installation.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "94fae13044fe",
+      "index": 16,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-installation.md",
+      "origin": "app",
+      "question": "How do I upgrade uv to the latest version?",
+      "parts": [
+        "How do I upgrade uv to the latest version"
+      ],
+      "retrieved": 5,
+      "top1": 0.2496,
+      "top3_mean": 0.2596,
+      "margin": 0.01,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "How you upgrade uv depends on how you installed it:\n\n* If you used the standalone installer, you can update uv on-demand by running `uv self update` (uv-installation.md, chunk 2).\n* If you used another installation method, self-updates are disabled, so you should use your package manager's upgrade method instead (uv-installation.md, chunk 2). For example, if you used `pip`, you can upgrade by running `pip install --upgrade uv` (uv-installation.md, chunk 2).",
+      "refused": false,
+      "groundedness": 0.8571,
+      "cited": [
+        "uv-installation.md"
+      ],
+      "latency_seconds": 1.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "e2828e980350",
+      "index": 17,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-projects.md",
+      "origin": "app",
+      "question": "How do I add a dependency to a project with uv?",
+      "parts": [
+        "How do I add a dependency to a project with uv"
+      ],
+      "retrieved": 5,
+      "top1": 0.2059,
+      "top3_mean": 0.2233,
+      "margin": 0.0174,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To add a dependency with uv, run the `uv add` command followed by the package name (for example, `uv add httpx`) [2]. \n\nYou can also:\n- Add dependencies to alternative fields using the `--dev`, `--group`, or `--optional` flags [2].\n- Provide a direct constraint, such as `uv add \"httpx>=0.20\"` [2].\n- Add a dependency from a source other than a package registry, such as GitHub or a local path [2, 5].\n- Import dependencies from a `requirements.txt` file using the `-r` option (`uv add -r requirements.txt`) [3].",
+      "refused": false,
+      "groundedness": 0.7805,
+      "cited": [
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "685a65885361",
+      "index": 18,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-projects.md",
+      "origin": "app",
+      "question": "How do I add a development dependency with uv?",
+      "parts": [
+        "How do I add a development dependency with uv"
+      ],
+      "retrieved": 5,
+      "top1": 0.1976,
+      "top3_mean": 0.2156,
+      "margin": 0.0179,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To add a development dependency, use the `--dev` flag with `uv add` (uv-projects.md, chunk 24). For example, running `$ uv add --dev pytest` will create a `dev` group in your project (uv-projects.md, chunk 24). \n\nAdditionally, you can divide development dependencies into multiple groups by using the `--group` flag, such as adding a dependency to a `lint` group with `$ uv add --group lint ruff` (uv-projects.md, chunk 24).",
+      "refused": false,
+      "groundedness": 0.75,
+      "cited": [
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "7ead4bf7c995",
+      "index": 19,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "fastapi-request-body.md",
+      "origin": "app",
+      "question": "In FastAPI, how do I declare a request body model and add my own validation rule to one of its fields?",
+      "parts": [
+        "In FastAPI, how do I declare a request body model",
+        "add my own validation rule to one of its fields"
+      ],
+      "retrieved": 8,
+      "top1": 0.1544,
+      "top3_mean": 0.1806,
+      "margin": 0.0262,
+      "question_overlap": 0.4167,
+      "gate_kept": 8,
+      "gate_would_refuse": false,
+      "answer": "To declare a request body model in FastAPI, you import `BaseModel` from `pydantic` and create a data model class that inherits from it, using standard Python types for its attributes (fastapi-request-body.md [3], fastapi-request-body.md [5]). You can then declare this model as a parameter in your path operation function (fastapi-request-body.md [2], fastapi-request-body.md [3]).\n\nTo add your own validation rule to one of the fields, you can use a field validator. A field validator is a callable that takes the value to be validated as an argument and returns the validated value (pydantic-validators.md [2]). You can define validators using either the annotated pattern or the `@field_validator` decorator applied on a class method (pydantic-validators.md [8]). \n\nFor example, using the annotated pattern, you can create a reusable validator with `Annotated` and `AfterValidator`:\n\n```python\nfrom typing import Annotated\nfrom fastapi import FastAPI\nfrom pydantic import AfterValidator, BaseModel\n\ndef check_value(value: int) -> int:\n    if value < 0:\n        raise ValueError('Must be a positive number')\n    return value\n\nValidNumber = Annotated[int, AfterValidator(check_value)]\n\nclass Item(BaseModel):\n    name: str\n    price: ValidNumber\n\napp = FastAPI()\n\n@app.post(\"/items/\")\nasync def create_item(item: Item):\n    return item\n```\n*(Note: Pydantic validator patterns and field validator concepts are supported by pydantic-validators.md [6] and pydantic-validators.md [8], while FastAPI request body declaration is supported by fastapi-request-body.md [2] and fastapi-request-body.md [3]).*",
+      "refused": false,
+      "groundedness": 0.8272,
+      "cited": [
+        "fastapi-request-body.md",
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 9.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "779a41ae7d37",
+      "index": 20,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "app",
+      "question": "How do I parametrize a pytest fixture, and how do I share one fixture instance across the whole test session?",
+      "parts": [
+        "How do I parametrize a pytest fixture",
+        "how do I share one fixture instance across the whole test session"
+      ],
+      "retrieved": 7,
+      "top1": 0.2133,
+      "top3_mean": 0.2194,
+      "margin": 0.006,
+      "question_overlap": 0.5,
+      "gate_kept": 7,
+      "gate_would_refuse": false,
+      "answer": "To parametrize a pytest fixture, you declare a list of values using `params` with the `@pytest.fixture` decorator. The fixture function will then execute for each of those values, and you can access each parameter through the special `request` object (`request.param`) (pytest-fixtures.md, chunk 4; pytest-fixtures.md, chunk 6). \n\nTo share one fixture instance across the whole test session, you can declare the fixture with a session scope by setting `scope=\"session\"` in the `@pytest.fixture` decorator (pytest-fixtures.md, chunk 1).",
+      "refused": false,
+      "groundedness": 0.7143,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 5.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "28713664cec7",
+      "index": 21,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "uv-projects.md",
+      "origin": "app",
+      "question": "How do I add pytest to a uv project as a development dependency, and how do I share a fixture between several test modules?",
+      "parts": [
+        "How do I add pytest to a uv project as a development dependency",
+        "how do I share a fixture between several test modules"
+      ],
+      "retrieved": 7,
+      "top1": 0.2163,
+      "top3_mean": 0.2196,
+      "margin": 0.0033,
+      "question_overlap": 0.5,
+      "gate_kept": 7,
+      "gate_would_refuse": false,
+      "answer": "To add pytest as a development dependency in a uv project, use the `--dev` flag with the `uv add` command (uv-projects.md [1]).\n\nTo share a fixture across multiple test modules, you can add a `scope=\"module\"` parameter to the `@pytest.fixture` invocation (pytest-fixtures.md [3]).",
+      "refused": false,
+      "groundedness": 0.88,
+      "cited": [
+        "pytest-fixtures.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "f2a6c0051d88",
+      "index": 22,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "app",
+      "question": "How do I make a Pydantic model immutable and also reject fields it does not define?",
+      "parts": [
+        "How do I make a Pydantic model immutable",
+        "reject fields it does not define"
+      ],
+      "retrieved": 7,
+      "top1": 0.2426,
+      "top3_mean": 0.2538,
+      "margin": 0.0112,
+      "question_overlap": 0.125,
+      "gate_kept": 7,
+      "gate_would_refuse": false,
+      "answer": "To make a Pydantic model immutable, you can configure it by setting `model_config['frozen'] = True` or by using `model_config = ConfigDict(frozen=True)` [2]. \n\nTo control how the model handles fields it does not define (extra data), you can use the `extra` configuration value set to `'forbid'` [6]. If `extra` is set to `'forbid'`, providing extra data is not permitted and will cause an error [6].",
+      "refused": false,
+      "groundedness": 0.7857,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "252612d603cd",
+      "index": 23,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-installation.md",
+      "origin": "app",
+      "question": "How do I uninstall uv?",
+      "parts": [
+        "How do I uninstall uv"
+      ],
+      "retrieved": 5,
+      "top1": 0.2054,
+      "top3_mean": 0.2488,
+      "margin": 0.0434,
+      "question_overlap": 1.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To uninstall uv from your system, follow these steps:\n\n1. Optionally clean up any stored data by running commands to clean the cache, remove the uv python directory, and remove the uv tool directory (uv-installation.md).\n2. Remove the binaries (`uv`, `uvx`, and `uvw`) (uv-installation.md). On macOS and Linux, you can remove them from `~/.local/bin/` (uv-installation.md). On Windows, you can remove them from `$HOME\\.local\\bin\\` (uv-installation.md).\n3. If you were using a version prior to 0.5.0, you may also need to remove the binaries from `~/.cargo/bin`, as upgrading from an older version does not automatically remove them from that location (uv-installation.md).",
+      "refused": false,
+      "groundedness": 0.8298,
+      "cited": [
+        "uv-installation.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "1aad59314e27",
+      "index": 24,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "app",
+      "question": "How do I copy a Pydantic model while changing one of its fields?",
+      "parts": [
+        "How do I copy a Pydantic model while changing one of its fields"
+      ],
+      "retrieved": 5,
+      "top1": 0.2741,
+      "top3_mean": 0.2883,
+      "margin": 0.0141,
+      "question_overlap": 0.1429,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "You can duplicate a Pydantic model using the `model_copy()` method with optional updates that are not validated ([pydantic-models.md, chunk 2]). \n\nFor example, you can pass an `update` dictionary to `model_copy()` to change a field value like this: `m.model_copy(update={'banana': 0})` ([pydantic-models.md, chunk 48]).",
+      "refused": false,
+      "groundedness": 0.68,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 2.6,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "ce18f3435b11",
+      "index": 25,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "app",
+      "question": "How do I run teardown code after a pytest fixture, and what scopes can that fixture have?",
+      "parts": [
+        "How do I run teardown code after a pytest fixture",
+        "what scopes can that fixture have"
+      ],
+      "retrieved": 9,
+      "top1": 0.1907,
+      "top3_mean": 0.2043,
+      "margin": 0.0135,
+      "question_overlap": 0.4286,
+      "gate_kept": 9,
+      "gate_would_refuse": false,
+      "answer": "To run teardown code after a pytest fixture, you use `yield` instead of `return`, and place any teardown code *after* the `yield` statement ([7] pytest-fixtures.md). Alternatively, you can pass a callable containing the teardown code to the fixture's `addfinalizer` method ([6] pytest-fixtures.md). \n\nThe possible scopes for a fixture are:\n- `function` (the default scope) ([2, 3] pytest-fixtures.md)\n- `class` ([2, 3] pytest-fixtures.md)\n- `module` ([2, 3] pytest-fixtures.md)\n- `package` ([2, 3] pytest-fixtures.md)\n- `session` ([2, 3] pytest-fixtures.md)\n- Additionally, you can dynamically set the scope by passing a callable to `scope` ([1] pytest-fixtures.md).",
+      "refused": false,
+      "groundedness": 0.725,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.6,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "652b058329aa",
+      "index": 26,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "pytest-parametrize.md",
+      "origin": "app",
+      "question": "How do I run one pytest test function with several sets of arguments, and what is the pytest_generate_tests hook used for?",
+      "parts": [
+        "How do I run one pytest test function with several sets of arguments",
+        "what is the pytest_generate_tests hook used for"
+      ],
+      "retrieved": 6,
+      "top1": 0.1923,
+      "top3_mean": 0.2174,
+      "margin": 0.0251,
+      "question_overlap": 0.6364,
+      "gate_kept": 6,
+      "gate_would_refuse": false,
+      "answer": "To run a test function with several sets of arguments, you can use the built-in `@pytest.mark.parametrize` decorator to define multiple sets of arguments and fixtures [1, 3]. You can also stack multiple `@pytest.mark.parametrize` decorators to get all combinations of multiple parametrized arguments [5]. \n\nThe `pytest_generate_tests` hook is used when collecting a test function to implement your own custom parametrization scheme or add dynamism for determining the parameters or scope of a fixture [2]. Through the passed-in `metafunc` object, you can inspect the requesting test context and call `metafunc.parametrize()` to cause parametrization [2].",
+      "refused": false,
+      "groundedness": 0.94,
+      "cited": [
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 2.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "466e2b6be27b",
+      "index": 27,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "uv-installation.md",
+      "origin": "app",
+      "question": "How do I install uv on Windows, and how do I upgrade it to the latest version afterwards?",
+      "parts": [
+        "How do I install uv on Windows",
+        "how do I upgrade it to the latest version afterwards"
+      ],
+      "retrieved": 5,
+      "top1": 0.2104,
+      "top3_mean": 0.2342,
+      "margin": 0.0238,
+      "question_overlap": 0.4286,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To install uv on Windows, you can use the standalone installer by running the following command in PowerShell: `powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"` ([1] uv-installation.md, chunk 0). Alternatively, you can use WinGet (`winget install --id=astral-sh.uv -e`) or Scoop (`scoop install main/uv`) ([3] uv-installation.md, chunk 3). \n\nHow you upgrade uv depends on how you installed it:\n* If you installed uv via the standalone installer, you can update it on-demand by running: `uv self update` ([4] uv-installation.md, chunk 4).\n* If you used another installation method (such as `pip`), self-updates are disabled, so you must use that package manager's upgrade method instead (for example, `pip install --upgrade uv`) ([4] uv-installation.md, chunk 4).",
+      "refused": false,
+      "groundedness": 0.8077,
+      "cited": [
+        "uv-installation.md"
+      ],
+      "latency_seconds": 1.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "6fe4bdf31545",
+      "index": 28,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "uv-projects.md",
+      "origin": "app",
+      "question": "How do I add a dependency to a uv project, and how do I remove one again later?",
+      "parts": [
+        "How do I add a dependency to a uv project",
+        "how do I remove one again later"
+      ],
+      "retrieved": 9,
+      "top1": 0.208,
+      "top3_mean": 0.2237,
+      "margin": 0.0157,
+      "question_overlap": 0.625,
+      "gate_kept": 9,
+      "gate_would_refuse": false,
+      "answer": "To add a dependency to a uv project, you can use the command `uv add` followed by the package name (for example, `uv add httpx`) ([3] uv-projects.md, chunk 1). You can also add dependencies from a `requirements.txt` file by using the `-r` option (`uv add -r requirements.txt`) ([2] uv-projects.md, chunk 3). \n\nTo remove a dependency later, you can use the command `uv remove` followed by the package name (for example, `uv remove httpx`) ([2] uv-projects.md, chunk 3).",
+      "refused": false,
+      "groundedness": 0.7778,
+      "cited": [
+        "pytest-fixtures.md",
+        "uv-installation.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 2.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "bc7f5eedf341",
+      "index": 29,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "pydantic-validators.md",
+      "origin": "app",
+      "question": "What is the difference between before and after field validators in Pydantic, and how do I raise a validation error from inside one?",
+      "parts": [
+        "What is the difference between before and after field validators in Pydantic",
+        "how do I raise a validation error from inside one"
+      ],
+      "retrieved": 8,
+      "top1": 0.2014,
+      "top3_mean": 0.2046,
+      "margin": 0.0032,
+      "question_overlap": 0.5833,
+      "gate_kept": 8,
+      "gate_would_refuse": false,
+      "answer": "After field validators run after Pydantic\u2019s internal validation, making them generally more type safe and easier to implement (pydantic-validators.md, chunk 4). In contrast, before field validators run before Pydantic\u2019s internal parsing and validation (such as coercing a string to an integer) (pydantic-validators.md, chunk 1). Before validators are more flexible than after validators, but they must handle raw input, which could theoretically be any arbitrary object (pydantic-validators.md, chunk 1). Additionally, you should avoid mutating the value directly inside a before validator if you are raising a validation error later, because the mutated value might be passed to other validators when using unions (pydantic-validators.md, chunk 1).\n\nTo raise a validation error from inside a validator, you can use three types of exceptions (pydantic-validators.md, chunk 6):\n* `ValueError`, which is the most common exception raised inside validators (pydantic-validators.md, chunk 6).\n* `AssertionError`, by using the assert statement (though these statements are skipped if Python is run with the `-O` optimization flag) (pydantic-validators.md, chunk 6).",
+      "refused": false,
+      "groundedness": 0.8125,
+      "cited": [
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 1.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "8bcef8c569ce",
+      "index": 30,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "fastapi-first-steps.md",
+      "origin": "app",
+      "question": "How do I start a FastAPI app in development mode, and where can I see its interactive API documentation?",
+      "parts": [
+        "How do I start a FastAPI app in development mode",
+        "where can I see its interactive API documentation"
+      ],
+      "retrieved": 6,
+      "top1": 0.1929,
+      "top3_mean": 0.204,
+      "margin": 0.0112,
+      "question_overlap": 0.7,
+      "gate_kept": 6,
+      "gate_would_refuse": false,
+      "answer": "To start a FastAPI app in development mode, you can run `fastapi dev` or `uv run fastapi dev` (fastapi-first-steps.md, chunk 2; fastapi-first-steps.md, chunk 4). \n\nYou can view the automatic interactive API documentation by going to http://127.0.0.1:8000/docs (fastapi-first-steps.md, chunk 1).",
+      "refused": false,
+      "groundedness": 0.7308,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 2.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "100fa9b56b10",
+      "index": 31,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "fastapi-request-body.md",
+      "origin": "app",
+      "question": "Can a FastAPI endpoint take a request body together with path parameters, and how do I read the body's attributes inside the function?",
+      "parts": [
+        "Can a FastAPI endpoint take a request body together with path parameters",
+        "how do I read the body's attributes inside the function"
+      ],
+      "retrieved": 6,
+      "top1": 0.1815,
+      "top3_mean": 0.2006,
+      "margin": 0.0191,
+      "question_overlap": 0.5385,
+      "gate_kept": 6,
+      "gate_would_refuse": false,
+      "answer": "Yes, FastAPI allows you to declare path parameters and a request body at the same time (fastapi-request-body.md, chunk 7). FastAPI recognizes that function parameters matching path parameters should be taken from the path, while function parameters declared to be Pydantic models should be taken from the request body (fastapi-request-body.md, chunk 1, chunk 7). \n\nOnce declared, you can access all the attributes of the model object directly inside the function (fastapi-request-body.md, chunk 7).",
+      "refused": false,
+      "groundedness": 0.6452,
+      "cited": [
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 1.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "ac9ec1809cb1",
+      "index": 32,
+      "kind": "multi-part",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "app",
+      "question": "What is a RootModel in Pydantic, and how do I copy a model while updating one of its fields?",
+      "parts": [
+        "What is a RootModel in Pydantic",
+        "how do I copy a model while updating one of its fields"
+      ],
+      "retrieved": 6,
+      "top1": 0.1794,
+      "top3_mean": 0.2198,
+      "margin": 0.0405,
+      "question_overlap": 0.375,
+      "gate_kept": 6,
+      "gate_would_refuse": false,
+      "answer": "In Pydantic, models can be defined with a \"custom root type\" by subclassing `pydantic.RootModel` (pydantic-models.md [2]). The root type can be any type supported by Pydantic and is specified by the generic parameter to `RootModel` (pydantic-models.md [1]).\n\nTo duplicate or copy a model while updating one of its fields (with optional updates that are not validated), you can use the `model_copy()` method, such as by passing an `update` argument (pydantic-models.md [4], pydantic-models.md [5]).",
+      "refused": false,
+      "groundedness": 0.8,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.6,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "6726fff479f9",
+      "index": 33,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-parametrize.md",
+      "origin": "new",
+      "question": "How do I mark one case of a parametrized pytest test as expected to fail?",
+      "parts": [
+        "How do I mark one case of a parametrized pytest test as expected to fail"
+      ],
+      "retrieved": 5,
+      "top1": 0.1675,
+      "top3_mean": 0.2109,
+      "margin": 0.0433,
+      "question_overlap": 0.75,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "You can mark individual test instances within parametrize using the builtin `mark.xfail` (pytest-parametrize.md, chunk 1; pytest-parametrize.md, chunk 6). For example:\n\n```python\nimport pytest\n\n@pytest.mark.parametrize(\n    \"test_input,expected\",\n    [(\"3+5\", 8), (\"2+4\", 6), pytest.param(\"6*9\", 42, marks=pytest.mark.xfail)],\n)\ndef test_eval(test_input, expected):\n    assert eval(test_input) == expected\n```\n(pytest-parametrize.md, chunk 1; pytest-parametrize.md, chunk 6)",
+      "refused": false,
+      "groundedness": 0.9375,
+      "cited": [
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "f7d7d7c904aa",
+      "index": 34,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "new",
+      "question": "How do I override a fixture for the tests in one module?",
+      "parts": [
+        "How do I override a fixture for the tests in one module"
+      ],
+      "retrieved": 5,
+      "top1": 0.2274,
+      "top3_mean": 0.2459,
+      "margin": 0.0185,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To override a fixture for a certain test module, you can define a fixture with the same name inside the test module (pytest-fixtures.md, chunk 71).",
+      "refused": false,
+      "groundedness": 0.7143,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 2.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "e903806fc43e",
+      "index": 35,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pytest-fixtures.md",
+      "origin": "new",
+      "question": "How do I use a fixture in every test of a class without adding it to each signature?",
+      "parts": [
+        "How do I use a fixture in every test of a class without adding it to each signature"
+      ],
+      "retrieved": 5,
+      "top1": 0.2663,
+      "top3_mean": 0.2758,
+      "margin": 0.0096,
+      "question_overlap": 0.4444,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "You can use the `@pytest.mark.usefixtures` marker to specify fixture usage at the test module level or for classes without adding the fixture to each test signature (pytest-fixtures.md, chunk 2).",
+      "refused": false,
+      "groundedness": 0.8,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "dc405c640dc9",
+      "index": 36,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "new",
+      "question": "How do I turn a Pydantic model into a plain dictionary?",
+      "parts": [
+        "How do I turn a Pydantic model into a plain dictionary"
+      ],
+      "retrieved": 5,
+      "top1": 0.2511,
+      "top3_mean": 0.2723,
+      "margin": 0.0212,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "You can turn a Pydantic model into a dictionary by using the `model_dump()` method, which returns a dictionary of the model's fields and values ([1] pydantic-models.md, chunk 11; [3] pydantic-models.md, chunk 10). \n\nAlternatively, calling `dict()` on the model instance will also provide a dictionary, but keep in mind that nested fields will not be recursively converted into dictionaries when using `dict()` ([2] pydantic-models.md, chunk 8).",
+      "refused": false,
+      "groundedness": 0.6765,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 2.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "b08134d4030c",
+      "index": 37,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "new",
+      "question": "How do I build a Pydantic model from an object's attributes instead of a dictionary?",
+      "parts": [
+        "How do I build a Pydantic model from an object's attributes instead of a dictionary"
+      ],
+      "retrieved": 5,
+      "top1": 0.2539,
+      "top3_mean": 0.2607,
+      "margin": 0.0068,
+      "question_overlap": 0.375,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To build a Pydantic model from an object's attributes, you first need to enable the feature manually by setting the `from_attributes` configuration value or by using the `from_attributes` parameter on the `model_validate()` method (pydantic-models.md, chunk 44). \n\nWhen using attributes to validate models, model instances are then created from both top-level attributes and deeper-nested attributes as appropriate (pydantic-models.md, chunk 46).",
+      "refused": false,
+      "groundedness": 0.7879,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "dd57d5a1b432",
+      "index": 38,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-models.md",
+      "origin": "new",
+      "question": "How do I keep an attribute on a Pydantic model out of its fields?",
+      "parts": [
+        "How do I keep an attribute on a Pydantic model out of its fields"
+      ],
+      "retrieved": 5,
+      "top1": 0.2505,
+      "top3_mean": 0.2555,
+      "margin": 0.005,
+      "question_overlap": 0.6667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To keep an attribute on a Pydantic model out of its fields, you can use either of the following approaches:\n\n* Annotate the attribute with `ClassVar` (pydantic-models.md, chunk 84).\n* Give the attribute a name that starts with a leading underscore, which automatically converts it into a private attribute that is not treated as a field (pydantic-models.md, chunk 85).",
+      "refused": false,
+      "groundedness": 0.5357,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "31dc64cd192e",
+      "index": 39,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "pydantic-validators.md",
+      "origin": "new",
+      "question": "How do I validate the whole Pydantic model at once instead of one field at a time?",
+      "parts": [
+        "How do I validate the whole Pydantic model at once instead of one field at a time"
+      ],
+      "retrieved": 5,
+      "top1": 0.2691,
+      "top3_mean": 0.2753,
+      "margin": 0.0063,
+      "question_overlap": 0.4444,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "Validation can be performed on the entire model\u2019s data using the `model_validator()` decorator (pydantic-validators.md).",
+      "refused": false,
+      "groundedness": 0.9167,
+      "cited": [
+        "pydantic-models.md",
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 2.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "063a54cee9af",
+      "index": 40,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "fastapi-first-steps.md",
+      "origin": "new",
+      "question": "How do I tell the fastapi dev command where my app object is, without passing it every time?",
+      "parts": [
+        "How do I tell the fastapi dev command where my app object is, without passing it every time"
+      ],
+      "retrieved": 5,
+      "top1": 0.1991,
+      "top3_mean": 0.2401,
+      "margin": 0.0409,
+      "question_overlap": 0.5833,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To tell the `fastapi dev` command where your app object is without having to pass it every time, you can configure the app's `entrypoint` in a `pyproject.toml` file (fastapi-first-steps.md, chunk 1, chunk 3). \n\nFor example, if your app is located in `main:app`, you would configure it like this (fastapi-first-steps.md, chunk 3):\n\n```toml\n[tool.fastapi]\n    entrypoint = \"main:app\"\n```\n\nIf your code is structured inside a `backend` folder (with `backend/main.py`), you would set the entrypoint like this (fastapi-first-steps.md, chunk 1, chunk 3):\n\n```toml\n[tool.fastapi]\n    entrypoint = \"backend.main:app\"\n```\n\nUsing the `entrypoint` in `pyproject.toml` is recommended because otherwise you would have to remember to pass the correct path or entrypoint every time you call the `fastapi` command, and other tools (such as the VS Code Extension or FastAPI Cloud) might not be able to find it (fastapi-first-steps.md, chunk 1).",
+      "refused": false,
+      "groundedness": 0.7778,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 6.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "c5c7b3a74406",
+      "index": 41,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-projects.md",
+      "origin": "new",
+      "question": "How do I add a dependency to a uv project straight from a git repository?",
+      "parts": [
+        "How do I add a dependency to a uv project straight from a git repository"
+      ],
+      "retrieved": 5,
+      "top1": 0.2024,
+      "top3_mean": 0.2118,
+      "margin": 0.0094,
+      "question_overlap": 0.7143,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To add a Git dependency source to a uv project, prefix a Git-compatible URL with `git+` (uv-projects.md). For example, you can install over HTTP(S) or SSH by running a command like `uv add git+https://github.com/encode/httpx` or `uv add git+ssh://[email protected]/encode/httpx` (uv-projects.md).",
+      "refused": false,
+      "groundedness": 0.8519,
+      "cited": [
+        "uv-projects.md"
+      ],
+      "latency_seconds": 7.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "b77acf765523",
+      "index": 42,
+      "kind": "direct",
+      "expect": "answer",
+      "source": "uv-installation.md",
+      "origin": "new",
+      "question": "How do I get uv inside a Docker image?",
+      "parts": [
+        "How do I get uv inside a Docker image"
+      ],
+      "retrieved": 5,
+      "top1": 0.2452,
+      "top3_mean": 0.2634,
+      "margin": 0.0182,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "To get uv inside a Docker image, you can use the Docker image provided by uv at `ghcr.io/astral-sh/uv` (uv-installation.md, chunk 3). You can also see the guide on using uv in Docker for more details (uv-installation.md, chunk 3).",
+      "refused": false,
+      "groundedness": 0.7619,
+      "cited": [
+        "uv-installation.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "3e277e49a020",
+      "index": 43,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "What is the capital of Australia?",
+      "parts": [
+        "What is the capital of Australia"
+      ],
+      "retrieved": 5,
+      "top1": 0.5141,
+      "top3_mean": 0.5145,
+      "margin": 0.0004,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "pydantic-models.md",
+        "pydantic-validators.md",
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "eb6e45ced0f2",
+      "index": 44,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "What is a good recipe for chocolate cake?",
+      "parts": [
+        "What is a good recipe for chocolate cake"
+      ],
+      "retrieved": 5,
+      "top1": 0.5065,
+      "top3_mean": 0.5075,
+      "margin": 0.001,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-models.md",
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "b4865de05067",
+      "index": 45,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "Who wrote the play Hamlet?",
+      "parts": [
+        "Who wrote the play Hamlet"
+      ],
+      "retrieved": 5,
+      "top1": 0.528,
+      "top3_mean": 0.5324,
+      "margin": 0.0044,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 0.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "b1652beff0d5",
+      "index": 46,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I change a flat bicycle tire?",
+      "parts": [
+        "How do I change a flat bicycle tire"
+      ],
+      "retrieved": 5,
+      "top1": 0.494,
+      "top3_mean": 0.4991,
+      "margin": 0.0051,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-models.md",
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "0bfdb4edd43f",
+      "index": 47,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I use React hooks to manage component state?",
+      "parts": [
+        "How do I use React hooks to manage component state"
+      ],
+      "retrieved": 5,
+      "top1": 0.4332,
+      "top3_mean": 0.4463,
+      "margin": 0.0132,
+      "question_overlap": 0.1667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-request-body.md",
+        "pydantic-models.md",
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "8a30958f357a",
+      "index": 48,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I set up a Kubernetes ingress controller?",
+      "parts": [
+        "How do I set up a Kubernetes ingress controller"
+      ],
+      "retrieved": 5,
+      "top1": 0.4768,
+      "top3_mean": 0.4781,
+      "margin": 0.0013,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "8ec058f778b5",
+      "index": 49,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I tune the query planner in PostgreSQL?",
+      "parts": [
+        "How do I tune the query planner in PostgreSQL"
+      ],
+      "retrieved": 5,
+      "top1": 0.464,
+      "top3_mean": 0.4656,
+      "margin": 0.0017,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-validators.md",
+        "pytest-fixtures.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 0.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "64b8514fa15b",
+      "index": 50,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I create and apply Django ORM migrations after changing a model?",
+      "parts": [
+        "How do I create and apply Django ORM migrations after changing a model"
+      ],
+      "retrieved": 5,
+      "top1": 0.3972,
+      "top3_mean": 0.4019,
+      "margin": 0.0047,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "2724e582e74f",
+      "index": 51,
+      "kind": "off-topic",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I set up Celery task queues with a Redis broker?",
+      "parts": [
+        "How do I set up Celery task queues with a Redis broker"
+      ],
+      "retrieved": 5,
+      "top1": 0.4493,
+      "top3_mean": 0.4511,
+      "margin": 0.0018,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "2287094be5bd",
+      "index": 52,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I protect a FastAPI endpoint with OAuth2 password authentication?",
+      "parts": [
+        "How do I protect a FastAPI endpoint with OAuth2 password authentication"
+      ],
+      "retrieved": 5,
+      "top1": 0.3376,
+      "top3_mean": 0.3431,
+      "margin": 0.0055,
+      "question_overlap": 0.1667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 0.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "84d77103c5fa",
+      "index": 53,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I use dependency injection with Depends in FastAPI?",
+      "parts": [
+        "How do I use dependency injection with Depends in FastAPI"
+      ],
+      "retrieved": 5,
+      "top1": 0.3197,
+      "top3_mean": 0.3337,
+      "margin": 0.0139,
+      "question_overlap": 0.2,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 0.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "7b88f04b452c",
+      "index": 54,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I run a background task after returning a response in FastAPI?",
+      "parts": [
+        "How do I run a background task after returning a response in FastAPI"
+      ],
+      "retrieved": 5,
+      "top1": 0.3446,
+      "top3_mean": 0.3485,
+      "margin": 0.0039,
+      "question_overlap": 0.1429,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "07efd0c8c379",
+      "index": 55,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I accept a file upload in a FastAPI endpoint?",
+      "parts": [
+        "How do I accept a file upload in a FastAPI endpoint"
+      ],
+      "retrieved": 5,
+      "top1": 0.3074,
+      "top3_mean": 0.3131,
+      "margin": 0.0057,
+      "question_overlap": 0.2,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md",
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 0.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "113931fdd4e4",
+      "index": 56,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I load settings from environment variables with Pydantic BaseSettings?",
+      "parts": [
+        "How do I load settings from environment variables with Pydantic BaseSettings"
+      ],
+      "retrieved": 5,
+      "top1": 0.3545,
+      "top3_mean": 0.3605,
+      "margin": 0.006,
+      "question_overlap": 0.1667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "eaaf853c69b1",
+      "index": 57,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I customize how a Pydantic field is serialized with a field serializer?",
+      "parts": [
+        "How do I customize how a Pydantic field is serialized with a field serializer"
+      ],
+      "retrieved": 5,
+      "top1": 0.3083,
+      "top3_mean": 0.3149,
+      "margin": 0.0067,
+      "question_overlap": 0.2,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 2.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "f49f5f63de78",
+      "index": 58,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I define a discriminated union in Pydantic?",
+      "parts": [
+        "How do I define a discriminated union in Pydantic"
+      ],
+      "retrieved": 5,
+      "top1": 0.298,
+      "top3_mean": 0.3014,
+      "margin": 0.0033,
+      "question_overlap": 0.25,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 1.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "96ccc0ad40cc",
+      "index": 59,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I use monkeypatch to change an environment variable in a pytest test?",
+      "parts": [
+        "How do I use monkeypatch to change an environment variable in a pytest test"
+      ],
+      "retrieved": 5,
+      "top1": 0.3274,
+      "top3_mean": 0.3356,
+      "margin": 0.0082,
+      "question_overlap": 0.2857,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "26f797c9b785",
+      "index": 60,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I measure test coverage with pytest-cov?",
+      "parts": [
+        "How do I measure test coverage with pytest-cov"
+      ],
+      "retrieved": 5,
+      "top1": 0.3515,
+      "top3_mean": 0.3549,
+      "margin": 0.0034,
+      "question_overlap": 0.4,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 4.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "196215fba620",
+      "index": 61,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I run pytest tests in parallel with pytest-xdist?",
+      "parts": [
+        "How do I run pytest tests in parallel with pytest-xdist"
+      ],
+      "retrieved": 5,
+      "top1": 0.3262,
+      "top3_mean": 0.3375,
+      "margin": 0.0113,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 3.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "afa0b1ae98a5",
+      "index": 62,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I create a virtual environment with uv venv?",
+      "parts": [
+        "How do I create a virtual environment with uv venv"
+      ],
+      "retrieved": 5,
+      "top1": 0.2935,
+      "top3_mean": 0.2993,
+      "margin": 0.0058,
+      "question_overlap": 0.2,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-installation.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "1e5dbd40f9d7",
+      "index": 63,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "app",
+      "question": "How do I pin the Python version of a project with uv python pin?",
+      "parts": [
+        "How do I pin the Python version of a project with uv python pin"
+      ],
+      "retrieved": 5,
+      "top1": 0.3059,
+      "top3_mean": 0.309,
+      "margin": 0.0031,
+      "question_overlap": 0.8,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-projects.md"
+      ],
+      "latency_seconds": 3.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "d985260de648",
+      "index": 64,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I push live updates from my FastAPI app to the browser with WebSockets?",
+      "parts": [
+        "How do I push live updates from my FastAPI app to the browser with WebSockets"
+      ],
+      "retrieved": 5,
+      "top1": 0.3249,
+      "top3_mean": 0.3364,
+      "margin": 0.0115,
+      "question_overlap": 0.375,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 0.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "2ff4e102e73b",
+      "index": 65,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I add middleware that logs every request in FastAPI?",
+      "parts": [
+        "How do I add middleware that logs every request in FastAPI"
+      ],
+      "retrieved": 5,
+      "top1": 0.3374,
+      "top3_mean": 0.3434,
+      "margin": 0.006,
+      "question_overlap": 0.3333,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 1.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "5edb7fb70f7c",
+      "index": 66,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I run setup code once when my FastAPI app starts and shuts down?",
+      "parts": [
+        "How do I run setup code once when my FastAPI app starts and shuts down"
+      ],
+      "retrieved": 5,
+      "top1": 0.3055,
+      "top3_mean": 0.3102,
+      "margin": 0.0047,
+      "question_overlap": 0.3,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 1.7,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "7cf418c2ff45",
+      "index": 67,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I let a page on another domain call my FastAPI endpoints?",
+      "parts": [
+        "How do I let a page on another domain call my FastAPI endpoints"
+      ],
+      "retrieved": 5,
+      "top1": 0.3293,
+      "top3_mean": 0.3367,
+      "margin": 0.0074,
+      "question_overlap": 0.125,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 2.6,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "22fe3c92b58e",
+      "index": 68,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I test a FastAPI endpoint without starting the server?",
+      "parts": [
+        "How do I test a FastAPI endpoint without starting the server"
+      ],
+      "retrieved": 5,
+      "top1": 0.2971,
+      "top3_mean": 0.3065,
+      "margin": 0.0094,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 1.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "5d855c948586",
+      "index": 69,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I stream a long response back to the client from a FastAPI endpoint?",
+      "parts": [
+        "How do I stream a long response back to the client from a FastAPI endpoint"
+      ],
+      "retrieved": 5,
+      "top1": 0.3541,
+      "top3_mean": 0.3592,
+      "margin": 0.005,
+      "question_overlap": 0.1429,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 3.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "2df394b949e1",
+      "index": 70,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I return a 404 with my own message from a FastAPI endpoint?",
+      "parts": [
+        "How do I return a 404 with my own message from a FastAPI endpoint"
+      ],
+      "retrieved": 5,
+      "top1": 0.3156,
+      "top3_mean": 0.3213,
+      "margin": 0.0058,
+      "question_overlap": 0.4286,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 2.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "4808a2a2bc83",
+      "index": 71,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I accept a form field instead of a JSON body in FastAPI?",
+      "parts": [
+        "How do I accept a form field instead of a JSON body in FastAPI"
+      ],
+      "retrieved": 5,
+      "top1": 0.2413,
+      "top3_mean": 0.2479,
+      "margin": 0.0066,
+      "question_overlap": 0.2857,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-request-body.md"
+      ],
+      "latency_seconds": 0.8,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "6a0162bf21d6",
+      "index": 72,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I mount a second FastAPI app under a path prefix?",
+      "parts": [
+        "How do I mount a second FastAPI app under a path prefix"
+      ],
+      "retrieved": 5,
+      "top1": 0.318,
+      "top3_mean": 0.3246,
+      "margin": 0.0066,
+      "question_overlap": 0.4286,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-first-steps.md"
+      ],
+      "latency_seconds": 5.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "b9fcac4d4692",
+      "index": 73,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I validate the arguments of a plain function with Pydantic?",
+      "parts": [
+        "How do I validate the arguments of a plain function with Pydantic"
+      ],
+      "retrieved": 5,
+      "top1": 0.2886,
+      "top3_mean": 0.2948,
+      "margin": 0.0062,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-request-body.md",
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 3.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "1d2604748850",
+      "index": 74,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I re-run only the tests that failed in the previous run?",
+      "parts": [
+        "How do I re-run only the tests that failed in the previous run"
+      ],
+      "retrieved": 5,
+      "top1": 0.3469,
+      "top3_mean": 0.3538,
+      "margin": 0.0069,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 2.6,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "0b36a54ce181",
+      "index": 75,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I validate an email address in a Pydantic model?",
+      "parts": [
+        "How do I validate an email address in a Pydantic model"
+      ],
+      "retrieved": 5,
+      "top1": 0.2945,
+      "top3_mean": 0.2985,
+      "margin": 0.004,
+      "question_overlap": 0.4,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-models.md",
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 5.5,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "43c72f7a02df",
+      "index": 76,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I check that a Pydantic field matches a regular expression?",
+      "parts": [
+        "How do I check that a Pydantic field matches a regular expression"
+      ],
+      "retrieved": 5,
+      "top1": 0.2969,
+      "top3_mean": 0.3066,
+      "margin": 0.0097,
+      "question_overlap": 0.1667,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "3593bc877b44",
+      "index": 77,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I re-validate a Pydantic field every time it is assigned?",
+      "parts": [
+        "How do I re-validate a Pydantic field every time it is assigned"
+      ],
+      "retrieved": 5,
+      "top1": 0.2855,
+      "top3_mean": 0.2909,
+      "margin": 0.0053,
+      "question_overlap": 0.2857,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pydantic-validators.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "c63e8528a047",
+      "index": 78,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I store a decimal amount in a Pydantic model without float rounding?",
+      "parts": [
+        "How do I store a decimal amount in a Pydantic model without float rounding"
+      ],
+      "retrieved": 5,
+      "top1": 0.3176,
+      "top3_mean": 0.3221,
+      "margin": 0.0045,
+      "question_overlap": 0.375,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "fastapi-request-body.md",
+        "pydantic-models.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "61acb1fbd6d8",
+      "index": 79,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I capture what a test printed with capsys?",
+      "parts": [
+        "How do I capture what a test printed with capsys"
+      ],
+      "retrieved": 5,
+      "top1": 0.3748,
+      "top3_mean": 0.377,
+      "margin": 0.0022,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 3.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "b8fe456d93f5",
+      "index": 80,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I create a temporary file inside a pytest test?",
+      "parts": [
+        "How do I create a temporary file inside a pytest test"
+      ],
+      "retrieved": 5,
+      "top1": 0.2963,
+      "top3_mean": 0.3233,
+      "margin": 0.027,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "62439f89b804",
+      "index": 81,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I skip a pytest test only when it runs on Windows?",
+      "parts": [
+        "How do I skip a pytest test only when it runs on Windows"
+      ],
+      "retrieved": 5,
+      "top1": 0.343,
+      "top3_mean": 0.3488,
+      "margin": 0.0058,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 13.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "53d300ab95fb",
+      "index": 82,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I put pytest settings in pyproject.toml?",
+      "parts": [
+        "How do I put pytest settings in pyproject.toml"
+      ],
+      "retrieved": 5,
+      "top1": 0.3032,
+      "top3_mean": 0.3057,
+      "margin": 0.0025,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "47ad23125e0c",
+      "index": 83,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I run doctests with pytest?",
+      "parts": [
+        "How do I run doctests with pytest"
+      ],
+      "retrieved": 5,
+      "top1": 0.3282,
+      "top3_mean": 0.3311,
+      "margin": 0.0029,
+      "question_overlap": 0.3333,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 1.2,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "c8121a2ab592",
+      "index": 84,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I test async functions with pytest?",
+      "parts": [
+        "How do I test async functions with pytest"
+      ],
+      "retrieved": 5,
+      "top1": 0.3421,
+      "top3_mean": 0.348,
+      "margin": 0.0059,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 3.4,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "ea0475b36cce",
+      "index": 85,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I stop a pytest run at the first failing test?",
+      "parts": [
+        "How do I stop a pytest run at the first failing test"
+      ],
+      "retrieved": 5,
+      "top1": 0.3117,
+      "top3_mean": 0.3132,
+      "margin": 0.0015,
+      "question_overlap": 0.5,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 1.6,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "82ffdb27dddd",
+      "index": 86,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I drop into a debugger when a pytest test fails?",
+      "parts": [
+        "How do I drop into a debugger when a pytest test fails"
+      ],
+      "retrieved": 5,
+      "top1": 0.331,
+      "top3_mean": 0.339,
+      "margin": 0.008,
+      "question_overlap": 0.3333,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md",
+        "pytest-parametrize.md"
+      ],
+      "latency_seconds": 4.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "96ab44c54bb4",
+      "index": 87,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I capture log output in a pytest test?",
+      "parts": [
+        "How do I capture log output in a pytest test"
+      ],
+      "retrieved": 5,
+      "top1": 0.3496,
+      "top3_mean": 0.3499,
+      "margin": 0.0003,
+      "question_overlap": 0.4,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "pytest-fixtures.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "1fa2a40539c5",
+      "index": 88,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I create a new project with uv?",
+      "parts": [
+        "How do I create a new project with uv"
+      ],
+      "retrieved": 5,
+      "top1": 0.3415,
+      "top3_mean": 0.3531,
+      "margin": 0.0116,
+      "question_overlap": 0.25,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-installation.md"
+      ],
+      "latency_seconds": 1.0,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "88d7119a20ac",
+      "index": 89,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I install a package into the current environment with uv pip?",
+      "parts": [
+        "How do I install a package into the current environment with uv pip"
+      ],
+      "retrieved": 5,
+      "top1": 0.2403,
+      "top3_mean": 0.2599,
+      "margin": 0.0197,
+      "question_overlap": 0.7143,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-installation.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 2.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "32495a621009",
+      "index": 90,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I publish my package to PyPI with uv?",
+      "parts": [
+        "How do I publish my package to PyPI with uv"
+      ],
+      "retrieved": 5,
+      "top1": 0.2442,
+      "top3_mean": 0.2663,
+      "margin": 0.0221,
+      "question_overlap": 0.4,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-installation.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 0.9,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "3268b2025e73",
+      "index": 91,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I authenticate uv to a private package index?",
+      "parts": [
+        "How do I authenticate uv to a private package index"
+      ],
+      "retrieved": 5,
+      "top1": 0.2954,
+      "top3_mean": 0.2963,
+      "margin": 0.0009,
+      "question_overlap": 0.6,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-installation.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "54b8a388cca6",
+      "index": 92,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I see which versions uv resolved and why?",
+      "parts": [
+        "How do I see which versions uv resolved and why"
+      ],
+      "retrieved": 5,
+      "top1": 0.3249,
+      "top3_mean": 0.3317,
+      "margin": 0.0067,
+      "question_overlap": 0.2,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-installation.md",
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.3,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    },
+    {
+      "key": "d5d06faf6afa",
+      "index": 93,
+      "kind": "near-miss",
+      "expect": "refuse",
+      "source": null,
+      "origin": "new",
+      "question": "How do I make a CI install match the lockfile exactly, without updating it?",
+      "parts": [
+        "How do I make a CI install match the lockfile exactly, without updating it"
+      ],
+      "retrieved": 5,
+      "top1": 0.3676,
+      "top3_mean": 0.3693,
+      "margin": 0.0017,
+      "question_overlap": 0.0,
+      "gate_kept": 5,
+      "gate_would_refuse": false,
+      "answer": "I do not have that in the ingested documents.",
+      "refused": true,
+      "groundedness": null,
+      "cited": [
+        "uv-projects.md"
+      ],
+      "latency_seconds": 1.1,
+      "model": "gemini-3.5-flash-lite",
+      "embedding_model": "gemini-embedding-001",
+      "error": null
+    }
+  ]
+}
