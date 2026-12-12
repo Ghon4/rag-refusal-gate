@@ -196,7 +196,7 @@ def figure_sweep(selection, n_answer, n_refuse, picked, out):
             row += 1
         panel.set_ylim(0, 114)
         panel.set_xlabel(SIGNALS[name]["label"])
-        panel.set_title(f"{SIGNALS[name]['label']}, chosen on the selection set")
+        panel.set_title(f"{SIGNALS[name]['label']},\nchosen on the selection set", fontsize=10)
         panel.grid(alpha=0.3)
     panels[0].set_ylabel("percent of that group")
     handles, labels = panels[0].get_legend_handles_labels()
