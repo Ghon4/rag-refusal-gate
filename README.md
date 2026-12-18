@@ -128,6 +128,16 @@ On macOS or Linux the commands are the same with `cp` and `uv` without `python -
 - When every question has a result, `probe.py` writes `results/run-<date>.json`.
 - `analyze.py` reads the newest run and writes `results/sweep.md`, `results/overlap.png`, `results/sweep.png` and `results/heldout.png`. No API calls.
 
+## Tests
+
+```powershell
+python -m uv run --with pytest pytest -q
+```
+
+`tests/test_published_numbers.py` recomputes every figure the write-up reports from `results/run-2026-12-12-1604.json`: the 93 questions and their 53/40 split, the 295 chunks the chunker cuts from the corpus, and what the two cutoffs do to the answerable and unanswerable questions. If a change to the chunker, the questions or the analysis moves one of those numbers, the test fails before the README can start disagreeing with the run. A new run means pinning its file here and updating the numbers in both places.
+
+CI runs the same command on every push and pull request.
+
 ## What is copied from the app
 
 `chunking.py` is the app's chunker unchanged, and `prompting.py` carries its `split_question` and `build_prompt`, both taken from [document-chat-rag](https://github.com/Ghon4/document-chat-rag) at commit `5457675` (the prompt lives in `src/python_ai/ask.py` there). I checked the copied chunker byte for byte and the prompt text line for line against that commit, so the chunks, the question splitting and the prompt are the ones the app really uses. If the app's prompt changes, they have to be copied again, or these numbers stop describing it.
